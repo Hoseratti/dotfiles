@@ -1,0 +1,95 @@
+# HTOP Color Configuration Template
+# This template generates a custom htoprc configuration with themed colors
+# Colors are defined using terminal color codes (0-255) or RGB hex values
+
+# htoprc configuration with custom colors
+fields=0 48 17 18 38 39 40 2 46 47 49 1
+sort_key=46
+sort_direction=-1
+tree_sort_key=0
+tree_sort_direction=1
+hide_kernel_threads=1
+hide_userland_threads=0
+shadow_other_users=0
+show_thread_names=0
+show_program_path=1
+highlight_base_name=0
+highlight_deleted_exe=1
+highlight_megabytes=1
+highlight_threads=1
+highlight_changes=0
+highlight_changes_delay_secs=5
+find_comm_in_cmdline=1
+strip_exe_from_cmdline=1
+show_merged_command=0
+tree_view=0
+tree_view_always_by_pid=0
+all_branches_collapsed=0
+header_margin=1
+detailed_cpu_time=0
+cpu_count_from_one=0
+show_cpu_usage=1
+show_cpu_frequency=0
+show_cpu_temperature=0
+degree_fahrenheit=0
+update_process_names=0
+account_guest_in_cpu_meter=0
+color_scheme=6
+
+# Custom color definitions using template variables
+# Main interface colors
+color_background=#130d0b
+color_text=#f9e0dc
+color_highlight=#f9b6ac
+color_selected=#221715
+
+# CPU meter colors (gradient)
+color_cpu_low=#ffd8c2
+color_cpu_med=#ffeee8
+color_cpu_high=#ff9790
+
+# Memory meter colors
+color_mem_used=#ffa2bd
+color_mem_buffers=#ffdb94
+color_mem_cache=#f2b2f2
+color_mem_available=#ffd8c2
+
+# Process list colors
+color_process_normal=#f9e0dc
+color_process_running=#ffd8c2
+color_process_sleeping=#84716e
+color_process_zombie=#ff9790
+color_process_stopped=#ffeee8
+
+# Header and border colors
+color_header=#bca6a3
+color_border=#84716e
+color_separator=#554441
+
+# Function key colors
+color_function_key=#ffe1bb
+color_function_desc=#f9e0dc
+
+# Tree view colors
+color_tree_line=#84716e
+color_tree_collapsed=#f9b6ac
+color_tree_expanded=#e7bdb6
+
+# Load average colors
+color_load_low=#ffd8c2
+color_load_med=#ffeee8
+color_load_high=#ff9790
+
+# Priority colors
+color_priority_high=#ff9790
+color_priority_normal=#f9e0dc
+color_priority_low=#84716e
+
+# Swap meter colors
+color_swap_used=#faaaa2
+color_swap_cache=#ffbeaf
+
+# Temperature colors (if enabled)
+color_temp_cool=#ffd8c2
+color_temp_warm=#ffeee8
+color_temp_hot=#ff9790

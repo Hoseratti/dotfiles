@@ -1,0 +1,28 @@
+[2026-08-26 01:18:42.114] [info]  ======= NEW SESSION =======
+[2026-08-26 01:18:42.123] [info]  App version: 9.30.0
+[2026-08-26 01:18:42.132] [info]  Build date: Tue Aug 04 2026 23:38:23 GMT+0700 (Western Indonesia Time)
+[2026-08-26 01:18:42.133] [info]  Time: Wed Aug 26 2026 01:18:42 GMT+0700 (Western Indonesia Time)
+[2026-08-26 01:18:42.178] [info]  Timezone: Asia/Jakarta
+[2026-08-26 01:18:42.178] [info]  ===========================
+[2026-08-26 01:18:43.105] [info]  Checking for update
+[2026-08-26 01:18:43.328] [info]  No stored API token
+[2026-08-26 01:18:43.386] [info]  Opening new window
+[2026-08-26 01:18:43.394] [info]  Successfully registered custom protocols
+[2026-08-26 01:18:43.506] [info]  ======= NEW SESSION =======
+[2026-08-26 01:18:43.515] [info]  App version: 9.30.0
+[2026-08-26 01:18:43.525] [info]  Build date: Tue Aug 04 2026 23:38:23 GMT+0700 (Western Indonesia Time)
+[2026-08-26 01:18:43.526] [info]  Time: Wed Aug 26 2026 01:18:43 GMT+0700 (Western Indonesia Time)
+[2026-08-26 01:18:43.570] [info]  Timezone: Asia/Jakarta
+[2026-08-26 01:18:43.570] [info]  ===========================
+[2026-08-26 01:18:43.680] [info]  Generated new staging user ID: 8592ccdf-38af-5562-8a06-65313e20379f
+[2026-08-26 01:18:44.199] [info]  Received second-instance app event
+[2026-08-26 01:18:44.199] [info]  No second-instance handler matched, activating the app
+[2026-08-26 01:18:45.308] [info]  Update for version 9.30.0 is not available (latest version: 9.30.0, downgrade is allowed).
+[2026-08-26 01:18:45.556] [info]  Closing a window
+[2026-08-26 01:18:45.580] [error] Error: ERR_FAILED (-2) loading 'https://app.todoist.com/app/integrations/desktop/login'
+    at rejectAndCleanup (node:electron/js2c/browser_init:2:89582)
+    at finishListener (node:electron/js2c/browser_init:2:89744)
+    at WebContents.stopLoadingListener (node:electron/js2c/browser_init:2:90131)
+    at WebContents.emit (node:events:521:24)
+    at emitter.emit (/tmp/.mount_todoisv0zM2H/resources/app.asar/node_modules/@sentry/electron/main/integrations/electron-breadcrumbs.js:92:28)
+[2026-08-26 01:18:45.596] [info]  App is quitting

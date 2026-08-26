@@ -1,0 +1,17 @@
+{
+    "appearance": {
+        "transparency": {
+            "enabled": true
+        }
+    },
+    "background": {
+        "wallpaperEnabled": true
+    },
+    "bar": {
+        "persistent": false,
+        "showOnHover": true
+    },
+    "sidebar": {
+        "enabled": true
+    }
+}
