@@ -26,9 +26,9 @@ gradient_color_2 = '#ffdb94'
 gradient_color_3 = '#ebd1ff'
 gradient_color_4 = '#f2b2f2'
 gradient_color_5 = '#ffa2bd'
-gradient_color_6 = '#ffbac7'
-gradient_color_7 = '#ffa9b2'
-gradient_color_8 = '#faaaa2'
+gradient_color_6 = '#ffbac8'
+gradient_color_7 = '#ffa8b3'
+gradient_color_8 = '#faaaa3'
 
 [smoothing]
 # Noise reduction (0-100) - higher = smoother but less responsive

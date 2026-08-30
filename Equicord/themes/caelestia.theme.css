@@ -58,7 +58,7 @@ body {
   --remove-bg-layer: off; /* turn on to remove the base --bg-3 layer for use with window transparency (WILL OVERRIDE BACKGROUND IMAGE) */
   --panel-blur: off; /* turn on to blur the background of panels */
   --blur-amount: 12px; /* amount of blur */
-  --bg-floating: #130d0b; /* you can set this to a more opaque color if floating panels look too transparent */
+  --bg-floating: #1b0905; /* you can set this to a more opaque color if floating panels look too transparent */
   /* chatbar options */
   --custom-chatbar: off; /* off: default chatbar, separated: chatbar separated from chat */
   --chatbar-height: 47px; /* height of the chatbar (56px by default, 47px to align with user panel, 56px recommended for separated) */
@@ -70,28 +70,28 @@ body {
 :root {
   --colors: on; /* turn off to use discord default colors */
   /* text colors */
-  --text-0: #61332d; /* text on colored elements */
-  --text-1: rgb(97.8823529412%, 89.0588235294%, 87.6470588235%); /* bright text on colored elements */
-  --text-2: rgb(97.7647058824%, 88.4509803922%, 86.9607843137%); /* headings and important text */
-  --text-3: #f9e0dc; /* normal text */
-  --text-4: #84716e; /* icon buttons and channels */
-  --text-5: #84716e; /* muted channels/chats and timestamps */
+  --text-0: #682c23; /* text on colored elements */
+  --text-1: rgb(100%, 88.7058823529%, 85.1764705882%); /* bright text on colored elements */
+  --text-2: rgb(100%, 88.0784313725%, 84.3529411765%); /* headings and important text */
+  --text-3: #ffdfd5; /* normal text */
+  --text-4: #996a5b; /* icon buttons and channels */
+  --text-5: #996a5b; /* muted channels/chats and timestamps */
   /* background and dark colors */
-  --bg-1: #302220; /* dark buttons when clicked */
-  --bg-2: #291d1b; /* dark buttons */
-  --bg-3: #130d0b; /* spacing, secondary elements */
-  --bg-4: #221715; /* main background color */
-  --hover: rgba(249, 224, 220, 0.08); /* channels and buttons when hovered */
-  --active: rgba(249, 224, 220, 0.1); /* channels and buttons when clicked or selected */
-  --active-2: rgba(249, 224, 220, 0.2); /* extra state for transparent buttons */
-  --message-hover: rgba(249, 224, 220, 0.08); /* messages when hovered */
+  --bg-1: #3e1d11; /* dark buttons when clicked */
+  --bg-2: #34180d; /* dark buttons */
+  --bg-3: #1b0905; /* spacing, secondary elements */
+  --bg-4: #2c130a; /* main background color */
+  --hover: rgba(255, 223, 213, 0.08); /* channels and buttons when hovered */
+  --active: rgba(255, 223, 213, 0.1); /* channels and buttons when clicked or selected */
+  --active-2: rgba(255, 223, 213, 0.2); /* extra state for transparent buttons */
+  --message-hover: rgba(255, 223, 213, 0.08); /* messages when hovered */
   /* accent colors */
   --accent-1: var(--blue-1); /* links and other accent text */
   --accent-2: var(--blue-2); /* small accent elements */
   --accent-3: var(--blue-3); /* accent buttons */
   --accent-4: var(--blue-4); /* accent buttons when hovered */
   --accent-5: var(--blue-5); /* accent buttons when clicked */
-  --accent-new: #f97386; /* stuff that's normally red like mute/deafen buttons */
+  --accent-new: #fd6f85; /* stuff that's normally red like mute/deafen buttons */
   --mention: linear-gradient(
       to right,
       color-mix(in hsl, var(--blue-2), transparent 90%) 40%,
@@ -119,33 +119,33 @@ body {
   --streaming: var(--purple-2); /* change to #593695 for default */
   --offline: var(--text-4); /* change to #83838b for default offline color */
   /* border colors */
-  --border-light: rgba(132, 113, 110, 0); /* light border color */
-  --border: rgba(132, 113, 110, 0.2); /* normal border color */
-  --button-border: rgba(132, 113, 110, 0); /* neutral border color of buttons */
+  --border-light: rgba(153, 106, 91, 0); /* light border color */
+  --border: rgba(153, 106, 91, 0.2); /* normal border color */
+  --button-border: rgba(153, 106, 91, 0); /* neutral border color of buttons */
   /* base colors */
-  --red-1: #f97386;
-  --red-2: rgb(97.3537469782%, 38.254096159%, 46.6338973946%);
-  --red-3: rgb(97.060435133%, 31.4101531023%, 40.7187751813%);
-  --red-4: rgb(96.7671232877%, 24.5662100457%, 34.803652968%);
-  --red-5: rgb(96.4738114424%, 17.722266989%, 28.8885307548%);
+  --red-1: #fd6f85;
+  --red-2: rgb(99.1179156594%, 36.4899274778%, 46.1928552243%);
+  --red-3: rgb(99.0201450443%, 29.450443191%, 40.2288477035%);
+  --red-4: rgb(98.9223744292%, 22.4109589041%, 34.2648401826%);
+  --red-5: rgb(98.8246038141%, 15.3714746172%, 28.3008326618%);
   --green-1: #ffd8c2;
   --green-2: rgb(100%, 79.0771456123%, 67.2745098039%);
   --green-3: rgb(100%, 73.4484088717%, 58.4705882353%);
   --green-4: rgb(100%, 67.8196721311%, 49.6666666667%);
   --green-5: rgb(100%, 62.1909353905%, 40.862745098%);
-  --blue-1: #f9b6ac;
-  --blue-2: rgb(97.090548579%, 64.6016743776%, 59.7525886759%);
-  --blue-3: rgb(96.5340383344%, 57.8307997356%, 52.0541969597%);
-  --blue-4: rgb(95.9775280899%, 51.0599250936%, 44.3558052434%);
-  --blue-5: rgb(95.4210178453%, 44.2890504516%, 36.6574135272%);
+  --blue-1: #ffb0a4;
+  --blue-2: rgb(100%, 61.8873087697%, 56.0980392157%);
+  --blue-3: rgb(100%, 54.7550096962%, 47.8823529412%);
+  --blue-4: rgb(100%, 47.6227106227%, 39.6666666667%);
+  --blue-5: rgb(100%, 40.4904115492%, 31.4509803922%);
   --yellow-1: #ffeee8;
   --yellow-2: rgb(100%, 86.2753623188%, 81.431372549%);
   --yellow-3: rgb(100%, 79.2173913043%, 71.8823529412%);
   --yellow-4: rgb(100%, 72.1594202899%, 62.3333333333%);
   --yellow-5: rgb(100%, 65.1014492754%, 52.7843137255%);
-  --purple-1: #ffa9b2;
-  --purple-2: rgb(100%, 57.9607843137%, 62.3602371181%);
-  --purple-3: rgb(100%, 49.6470588235%, 54.9165526676%);
-  --purple-4: rgb(100%, 41.3333333333%, 47.4728682171%);
-  --purple-5: rgb(100%, 33.0196078431%, 40.0291837665%);
+  --purple-1: #ffa8b3;
+  --purple-2: rgb(100%, 57.5882352941%, 62.9506423259%);
+  --purple-3: rgb(100%, 49.2941176471%, 55.7052062204%);
+  --purple-4: rgb(100%, 41%, 48.4597701149%);
+  --purple-5: rgb(100%, 32.7058823529%, 41.2143340095%);
 }

@@ -11,6 +11,14 @@
         "persistent": false,
         "showOnHover": true
     },
+    "launcher": {
+        "enableDangerousActions": false,
+        "showOnHover": true,
+        "useFuzzy": {
+            "apps": false
+        },
+        "vimKeybinds": false
+    },
     "sidebar": {
         "enabled": true
     }

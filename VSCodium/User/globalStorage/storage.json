@@ -1,0 +1,65 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "025112dffa7861b0cefeaa0dffad0ce412135a27b5b8816f45def8921dc50f3b",
+    "telemetry.devDeviceId": "c1b21861-c44a-45d7-80e2-b8da7b6e8093",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [],
+        "emptyWindows": [
+            {
+                "backupFolder": "1788097068023"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {},
+        "emptyWindows": {
+            "1788097068023": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1b0905",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#ffdfd5",
+            "background": "#1b0905",
+            "editorBackground": "#1b0905",
+            "titleBarBackground": "#34180d",
+            "titleBarBorder": "rgba(0, 0, 0, 0)",
+            "activityBarBackground": "#34180d",
+            "activityBarBorder": "rgba(0, 0, 0, 0)",
+            "sideBarBackground": "#2c130a",
+            "sideBarBorder": "rgba(0, 0, 0, 0)",
+            "statusBarBackground": "#34180d",
+            "statusBarBorder": "rgba(0, 0, 0, 0)",
+            "statusBarNoFolderBackground": "#34180d",
+            "windowBorder": "rgba(0, 0, 0, 0)"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "backupPath": "/home/chloe/.config/VSCodium/Backups/1788097068023",
+            "uiState": {
+                "mode": 0,
+                "x": 1,
+                "y": 0,
+                "width": 948,
+                "height": 1159
+            }
+        },
+        "openedWindows": []
+    }
+}
